@@ -1,10 +1,10 @@
 # Latest Google Scholar snapshot
 
-Observed at `2026-11-27T21:19:08Z`.
+Observed at `2026-12-01T02:10:09Z`.
 
 | Metric | All | Recent window |
 |---|---:|---:|
-| Citations | 1075 | 924 |
+| Citations | 1076 | 925 |
 | h-index | 20 | 17 |
 | i10-index | 31 | 30 |
 | Publications tracked | 77 |  |
@@ -13,4 +13,4 @@ Observed at `2026-11-27T21:19:08Z`.
 
 | Publication | Previous | Current | Change | Type |
 |---|---:|---:|---:|---|
-| A genomic imprinting model of termite caste determination: not genetic but epigenetic inheritance influences offspring caste fate | 70.0 | 71 | +1 | citation_increase |
+| Genomic data provide insights into the classification of extant termites | 108.0 | 109 | +1 | citation_increase |

@@ -1,6 +1,6 @@
 # Latest Google Scholar snapshot
 
-Observed at `2026-12-01T02:10:09Z`.
+Observed at `2026-12-03T15:04:59Z`.
 
 | Metric | All | Recent window |
 |---|---:|---:|
@@ -11,6 +11,4 @@ Observed at `2026-12-01T02:10:09Z`.
 
 ## Changes in this observation
 
-| Publication | Previous | Current | Change | Type |
-|---|---:|---:|---:|---|
-| Genomic data provide insights into the classification of extant termites | 108.0 | 109 | +1 | citation_increase |
+No per-publication changes were detected relative to the preceding observation.

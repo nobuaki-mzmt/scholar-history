@@ -1,10 +1,10 @@
 # Latest Google Scholar snapshot
 
-Observed at `2026-12-04T20:53:18Z`.
+Observed at `2026-12-08T02:03:13Z`.
 
 | Metric | All | Recent window |
 |---|---:|---:|
-| Citations | 1077 | 926 |
+| Citations | 1078 | 927 |
 | h-index | 20 | 17 |
 | i10-index | 31 | 30 |
 | Publications tracked | 77 |  |
@@ -13,4 +13,4 @@ Observed at `2026-12-04T20:53:18Z`.
 
 | Publication | Previous | Current | Change | Type |
 |---|---:|---:|---:|---|
-| Variation in soldier investment is linked to the evolution of termite soldier defense strategies | 4.0 | 5 | +1 | citation_increase |
+| Subterranean termites (Coptotermes formosanus [Blattodea: Rhinotermitidae]) colonies can readily intercept commercial inground bait stations placed at label … | 12.0 | 13 | +1 | citation_increase |

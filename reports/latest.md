@@ -1,6 +1,6 @@
 # Latest Google Scholar snapshot
 
-Observed at `2026-12-08T02:03:13Z`.
+Observed at `2026-12-10T03:05:51Z`.
 
 | Metric | All | Recent window |
 |---|---:|---:|
@@ -11,6 +11,4 @@ Observed at `2026-12-08T02:03:13Z`.
 
 ## Changes in this observation
 
-| Publication | Previous | Current | Change | Type |
-|---|---:|---:|---:|---|
-| Subterranean termites (Coptotermes formosanus [Blattodea: Rhinotermitidae]) colonies can readily intercept commercial inground bait stations placed at label … | 12.0 | 13 | +1 | citation_increase |
+No per-publication changes were detected relative to the preceding observation.

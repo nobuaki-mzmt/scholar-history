@@ -1,6 +1,6 @@
 # Latest Google Scholar snapshot
 
-Observed at `2026-12-16T21:06:01Z`.
+Observed at `2026-12-18T17:43:45Z`.
 
 | Metric | All | Recent window |
 |---|---:|---:|

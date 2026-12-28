@@ -1,14 +1,14 @@
 {
-  "observed_at_utc": "2026-12-25T18:44:11Z",
+  "observed_at_utc": "2026-12-28T22:30:36Z",
   "profile_name": "Nobuaki Mizumoto",
   "profile_url": "https://scholar.google.co.jp/citations?user=bALkDW4AAAAJ&hl=en",
   "data_source": "serpapi",
-  "publication_count": 78,
-  "total_citations": 1091,
-  "recent_citations": 940,
+  "publication_count": 79,
+  "total_citations": 1100,
+  "recent_citations": 949,
   "h_index": 20,
   "recent_h_index": 17,
-  "i10_index": 31,
+  "i10_index": 32,
   "recent_i10_index": 31,
   "recent_since_year": "2021"
 }

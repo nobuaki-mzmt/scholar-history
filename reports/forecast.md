@@ -1,19 +1,19 @@
 # Citation forecast
 
-Latest observation: **1,100 citations** on 2026-12-30.
+Latest observation: **1,104 citations** on 2027-01-01.
 
 ## Model comparison
 
 | Model | Training RMSE | Backtest RMSE | 2026 | 2027 | 2028 | 2029 | 2030 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Linear | 158.3 | 637.9 | 788 | 883 | 978 | 1073 | 1168 |
-| Quadratic | 29.2 | 307.9 | 1060 | 1297 | 1557 | 1839 | 2145 |
-| Exponential | 295.7 | 3180.3 | 2029 | 3328 | 5464 | 8960 | 14694 |
-| Shifted power law | 9.3 | 12.1 | 1099 | 1444 | 1870 | 2386 | 3008 |
+| Linear | 162.6 | 648.6 | 914 | 1014 | 1113 | 1212 | 1311 |
+| Quadratic | 29.5 | 314.7 | 1304 | 1566 | 1851 | 2159 | 2490 |
+| Exponential | 285.4 | 3272.4 | 3132 | 5103 | 8304 | 13512 | 21986 |
+| Shifted power law | 9.2 | 11.9 | 1444 | 1870 | 2387 | 3009 | 3751 |
 
 **Recommended simple extrapolation: Shifted power law.** It had the lowest RMSE when models were fit only through 2023-01-01 and then asked to predict the later 2026 observations.
 
-As a short-term sanity check, a straight line fitted only to observations from April 2026 onward gives year-end forecasts of **2026: 1105**, **2027: 1426**, **2028: 1747**, **2029: 2068**, **2030: 2388**.
+As a short-term sanity check, a straight line fitted only to observations from April 2026 onward gives year-end forecasts of **2027: 1424**, **2028: 1745**, **2029: 2064**, **2030: 2384**, **2031: 2704**.
 
 ## Milestones under the recommended model
 

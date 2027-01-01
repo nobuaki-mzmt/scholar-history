@@ -1,5 +1,5 @@
-model,training_rmse,backtest_rmse,forecast_2026,forecast_2027,forecast_2028,forecast_2029,forecast_2030
-Linear,158.3,637.91,788.0,883.0,978.3,1073.3,1168.4
-Quadratic,29.23,307.86,1060.2,1296.6,1556.7,1839.2,2144.7
-Exponential,295.66,3180.32,2029.3,3327.7,5464.3,8960.5,14693.7
-Shifted power law,9.28,12.12,1098.6,1443.9,1869.8,2386.4,3008.0
+model,training_rmse,backtest_rmse,forecast_2027,forecast_2028,forecast_2029,forecast_2030,forecast_2031
+Linear,162.58,648.59,914.4,1013.7,1112.7,1211.7,1310.8
+Quadratic,29.5,314.73,1304.3,1566.4,1851.1,2159.0,2490.1
+Exponential,285.35,3272.41,3132.3,5103.5,8304.1,13512.0,21986.0
+Shifted power law,9.21,11.91,1444.3,1870.3,2387.1,3009.0,3750.6
